@@ -206,3 +206,16 @@
   font-size: min(clamp(42px, 6.1vw, 84px), 8.5cqi);
   white-space: nowrap;
 }
+
+@media (min-width: 1024px) {
+  .kh-awards-section .kh-heading > div {
+    flex: 1;
+    min-width: 0;
+    container-type: inline-size;
+  }
+  #kh-awards-title {
+    font-size: min(clamp(42px, 6.1vw, 84px), 10cqi);
+    white-space: nowrap;
+  }
+  #kh-awards-title br { display: none; }
+}
