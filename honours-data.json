@@ -15,7 +15,8 @@
   "featuredMention": {
     "issuer": "FICCI FLO",
     "image": "mark-96.png",
-    "text": "Mentioned Kesar Da Dhaba as Best North Indian Restaurant in 2025."
+    "text": "Best North Indian Restaurant",
+    "year": "2025"
   },
   "ratings":[
     {"issuer":"Tripadvisor","rating":"4.2","image":"award-934.png","label":"User rating shown by Kesar Da Dhaba"},

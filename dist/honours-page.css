@@ -50,7 +50,7 @@
   border-bottom: 1px solid #e0d8c4;
 }
 
-.hnr-archive-list .hnr-award-paired:has(time) {
+.hnr-archive-list :is(.hnr-award-paired, .hnr-mention):has(.hnr-award-year) {
   grid-template-columns: var(--hnr-logo-column) minmax(0, 1fr) auto;
   grid-template-areas: "logo copy year";
 }
@@ -100,7 +100,7 @@
     align-content: center;
   }
 
-  .hnr-archive-list .hnr-award-paired:has(time) {
+  .hnr-archive-list :is(.hnr-award-paired, .hnr-mention):has(.hnr-award-year) {
     grid-template-columns: var(--hnr-logo-column) minmax(0, 1fr);
     grid-template-areas: "logo copy" "logo year";
     row-gap: 3px;

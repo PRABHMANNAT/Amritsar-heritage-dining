@@ -57,6 +57,7 @@ export function honoursPage(){return `<div class="hnr-page">
     <section class="hnr-mention" aria-labelledby="hnr-mention-title">
       <div class="hnr-mention-mark"><img src="${assets+data.featuredMention.image}" alt="" width="375" height="188" loading="lazy" decoding="async"></div>
       <div class="hnr-award-copy"><h3 id="hnr-mention-title">${esc(data.featuredMention.issuer)}</h3><p>${esc(data.featuredMention.text)}</p></div>
+      <time class="hnr-award-year" datetime="${esc(data.featuredMention.year)}">${esc(data.featuredMention.year)}</time>
     </section>
   </div>
   <div class="hnr-award-grid">${earlierAwards.map(awardCard).join('')}</div>
