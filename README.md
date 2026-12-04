@@ -94,7 +94,7 @@ The mobile panel is used below 1024px to leave room for the added desktop link. 
 
 Journal refinements: the existing muted kitchen reel now plays only while visible, with a pause control and reduced-motion fallback. The title types in once, while the full text remains available to assistive technology. The original botanical SVG repeats across the journal and article pages, with quieter reading surfaces. The legacy sign sits above the golden directions action. The back-to-top ring follows document scroll progress.
 
-The journal hero now uses the user-selected reel https://www.instagram.com/reels/DTNoVwhAWKs/ (self-hosted H.264/AAC, with audio retained). It loops muted by default and exposes only a sound toggle; automatic offscreen/hidden-tab suspension conserves resources. Post titles use Georgia with more generous line spacing for legibility.
+The journal hero uses the supplied Kesar.mp4, encoded as a fast-start 648 x 1152 H.264/AAC MP4 at 24 fps with the full 62.6-second running time and audio retained. The WebP poster comes from the opening scene. It loops muted by default and exposes only a sound toggle; automatic offscreen/hidden-tab suspension conserves resources. Post titles use Georgia with more generous line spacing for legibility.
 
 All generated pages now use the same `siteFooter` from `footer.mjs` and responsive rules in `dist/footer.css`. Journal-specific footer markup and overrides have been removed. The shared footer preserves the original wordmark, heritage description, legacy sign, yellow large wordmark, and full page directory. Mobile layouts retain the left legacy sign/right visit action with accessible link spacing.
 
