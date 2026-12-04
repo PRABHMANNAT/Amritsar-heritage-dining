@@ -219,3 +219,20 @@
   }
   #kh-awards-title br { display: none; }
 }
+
+@media (min-width: 1024px) {
+  :is(.kh-journal, .kh-instagram) .kh-heading > div {
+    flex: 1;
+    min-width: 0;
+    container-type: inline-size;
+  }
+  .kh-instagram .kh-heading { flex-wrap: nowrap; }
+  .kh-visit-details { container-type: inline-size; }
+
+  #kh-journal-title { font-size: min(clamp(42px, 6.1vw, 84px), 9.8cqi); }
+  #kh-instagram-title { font-size: min(clamp(40px, 5.7vw, 78px), 9cqi); }
+  #kh-visit-title { font-size: min(clamp(46px, 5vw, 70px), 10cqi); }
+
+  :is(#kh-journal-title, #kh-instagram-title, #kh-visit-title) { white-space: nowrap; }
+  :is(#kh-journal-title, #kh-instagram-title, #kh-visit-title) br { display: none; }
+}
