@@ -200,3 +200,9 @@
   .kh-welcome-copy #kh-menu-title { font-size: min(84px, 12cqi); white-space: nowrap; }
   #kh-menu-title br { display: none; }
 }
+
+.kh-celebrity-section .kh-centered { container-type: inline-size; }
+#kh-celebs-title {
+  font-size: min(clamp(42px, 6.1vw, 84px), 8.5cqi);
+  white-space: nowrap;
+}
