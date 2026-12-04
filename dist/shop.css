@@ -31,3 +31,8 @@
  .pantry-film-navigation button:disabled{background:transparent;color:#e4d9ac;opacity:.4;cursor:default}
  .pantry-film-navigation>span{font-size:11px;letter-spacing:.12em;color:#eee4c3;font-variant-numeric:tabular-nums}
 }
+
+@media (min-width: 1024px) {
+  .pantry-closing h2 { white-space: nowrap; }
+  .pantry-closing h2 br { display: none; }
+}
