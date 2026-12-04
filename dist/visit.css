@@ -10,7 +10,7 @@
 .arrival-opening-copy{position:relative;padding:52px 44px;align-self:center}
 .arrival-opening-copy .arrival-kicker{color:#d8c57d}
 .arrival-opening h1{font-size:clamp(76px,8.2vw,118px);margin:24px 0;line-height:.95;letter-spacing:-.065em}
-.arrival-opening h1 em{color:#ffde59}
+.arrival-opening h1 em{color:#ffde59;font-style:italic}
 .arrival-opening-copy>p{font-size:18px;color:#d7ddca;line-height:1.6;margin:25px 0}
 .arrival-hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .arrival-button{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;min-height:58px;padding:9px 10px 9px 23px;background:#062c1a;color:#fff9e8;border-radius:60px;font-size:14px;text-decoration:none;transition:transform .25s,box-shadow .25s}
@@ -256,3 +256,15 @@
 .arrival-location .arrival-contact-links a:focus-visible{outline:2px solid #062c1a;outline-offset:5px}
 @media(max-width:1000px){.arrival-location.arrival-wrap{padding:38px 32px 42px}}
 @media(max-width:700px){.arrival-location.arrival-wrap{padding:30px 20px 34px}}
+
+@media (min-width: 1024px) {
+  .arrival-opening-copy {
+    min-width: 0;
+    container-type: inline-size;
+  }
+  #arrival-title {
+    font-size: min(90px, 20cqi);
+    white-space: nowrap;
+  }
+  #arrival-title br { display: none; }
+}
