@@ -18,13 +18,17 @@ const awardCard = award => {
   const details = [award.years, award.region].filter(Boolean).join(' · ') || award.label;
   const logo = `<img${imageClass} src="${assets+(artwork?.image||award.image)}" alt="${award.clientSupplied ? '' : esc(award.issuer)}" width="${artwork?.width||375}" height="${artwork?.height||175}" loading="lazy" decoding="async">`;
   if (award.clientSupplied) {
+    const year = esc(award.years || '');
+    const yearLabel = /^\d{4}$/.test(year)
+      ? `<time class="hnr-award-year" datetime="${year}">${year}</time>`
+      : `<span class="hnr-award-year">${year}</span>`;
     return `<article class="hnr-award-paired" data-hnr-reveal>
       <div class="hnr-award-art">${logo}</div>
       <div class="hnr-award-copy">
         <h3>${esc(award.title)}</h3>
         <p>${esc(award.issuer)}</p>
-      </div>${award.years ? `
-      <time class="hnr-award-year" datetime="${esc(award.years)}">${esc(award.years)}</time>` : ''}
+      </div>${year ? `
+      ${yearLabel}` : ''}
     </article>`;
   }
   return `<article data-hnr-reveal>
