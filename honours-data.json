@@ -19,8 +19,10 @@
     "year": "2025"
   },
   "ratings":[
-    {"issuer":"Tripadvisor","rating":"4.2","image":"award-934.png","label":"User rating shown by Kesar Da Dhaba"},
-    {"issuer":"Justdial","rating":"4.3","image":"award-939.png","label":"User’s Choice rating shown by Kesar Da Dhaba"}
+    {"issuer":"Tripadvisor","rating":"4.2","image":"/assets/honours/mark-622.png"},
+    {"issuer":"Justdial","rating":"4.3","image":"/assets/honours/mark-3.png"},
+    {"issuer":"Zomato","rating":"4.4","image":"/assets/menu/zomato-app.webp"},
+    {"issuer":"Google","rating":"4.1","image":"/assets/honours/google-wordmark.png"}
   ],
   "reviews":[
     {"issuer":"The Hindu","image":"mark-4.png","quote":true,"text":"Lassi so thick you need a spoon to scoop it, served with dollops of ghee.","note":"The review also celebrates creamy phirni served in earthen pots. Excerpt from our official archive."},
