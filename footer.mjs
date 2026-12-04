@@ -29,7 +29,7 @@ export function siteFooter(map) {
     </div>
     <div class="footer-colophon">
       <span>© ${new Date().getFullYear()} Kesar Da Dhaba</span>
-      <span>A house of traditional food.</span>
+      <span>POWERED BY GRAYSCALE STUDIOS</span>
     </div>
   </footer>`;
 }
