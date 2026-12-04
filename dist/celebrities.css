@@ -45,3 +45,8 @@
 .celebs-more button:active{translate:0 2px;box-shadow:0 2px 0 #d4b444}
 
 @media(prefers-reduced-motion:reduce){.celebs-more button{transition:none}.celebs-more button:is(:hover,:active){translate:none}}
+
+@media (min-width: 1024px) {
+  #celebs-title { white-space: nowrap; }
+  #celebs-title br { display: none; }
+}
