@@ -1,0 +1,150 @@
+{
+  "capturedAt": "2026-12-05T09:34:37.684Z",
+  "reducedMotion": true,
+  "screenshots": [
+    {
+      "file": "home-desktop-01.jpg",
+      "route": "/",
+      "width": 1440,
+      "label": "home desktop — view 1"
+    },
+    {
+      "file": "home-desktop-02.jpg",
+      "route": "/",
+      "width": 1440,
+      "label": "home desktop — view 2"
+    },
+    {
+      "file": "home-desktop-03.jpg",
+      "route": "/",
+      "width": 1440,
+      "label": "home desktop — view 3"
+    },
+    {
+      "file": "home-desktop-04.jpg",
+      "route": "/",
+      "width": 1440,
+      "label": "home desktop — view 4"
+    },
+    {
+      "file": "home-desktop-05.jpg",
+      "route": "/",
+      "width": 1440,
+      "label": "home desktop — view 5"
+    },
+    {
+      "file": "home-desktop-06.jpg",
+      "route": "/",
+      "width": 1440,
+      "label": "home desktop — view 6"
+    },
+    {
+      "file": "home-mobile-01.jpg",
+      "route": "/",
+      "width": 390,
+      "label": "home mobile — view 1"
+    },
+    {
+      "file": "home-mobile-02.jpg",
+      "route": "/",
+      "width": 390,
+      "label": "home mobile — view 2"
+    },
+    {
+      "file": "home-mobile-03.jpg",
+      "route": "/",
+      "width": 390,
+      "label": "home mobile — view 3"
+    },
+    {
+      "file": "home-mobile-04.jpg",
+      "route": "/",
+      "width": 390,
+      "label": "home mobile — view 4"
+    },
+    {
+      "file": "home-mobile-05.jpg",
+      "route": "/",
+      "width": 390,
+      "label": "home mobile — view 5"
+    },
+    {
+      "file": "home-mobile-06.jpg",
+      "route": "/",
+      "width": 390,
+      "label": "home mobile — view 6"
+    },
+    {
+      "file": "home-mobile-07.jpg",
+      "route": "/",
+      "width": 390,
+      "label": "home mobile — view 7"
+    },
+    {
+      "file": "home-mobile-08.jpg",
+      "route": "/",
+      "width": 390,
+      "label": "home mobile — view 8"
+    },
+    {
+      "file": "menu-desktop-01.jpg",
+      "route": "/our-menu/",
+      "width": 1440,
+      "label": "menu desktop — view 1"
+    },
+    {
+      "file": "menu-desktop-02.jpg",
+      "route": "/our-menu/",
+      "width": 1440,
+      "label": "menu desktop — view 2"
+    },
+    {
+      "file": "menu-desktop-03.jpg",
+      "route": "/our-menu/",
+      "width": 1440,
+      "label": "menu desktop — view 3"
+    },
+    {
+      "file": "menu-desktop-04.jpg",
+      "route": "/our-menu/",
+      "width": 1440,
+      "label": "menu desktop — view 4"
+    },
+    {
+      "file": "menu-desktop-05.jpg",
+      "route": "/our-menu/",
+      "width": 1440,
+      "label": "menu desktop — view 5"
+    },
+    {
+      "file": "menu-desktop-06.jpg",
+      "route": "/our-menu/",
+      "width": 1440,
+      "label": "menu desktop — view 6"
+    },
+    {
+      "file": "menu-desktop-07.jpg",
+      "route": "/our-menu/",
+      "width": 1440,
+      "label": "menu desktop — view 7"
+    },
+    {
+      "file": "menu-desktop-08.jpg",
+      "route": "/our-menu/",
+      "width": 1440,
+      "label": "menu desktop — view 8"
+    },
+    {
+      "file": "home-desktop-07.jpg",
+      "route": "/",
+      "width": 1440,
+      "label": "Homepage recognition — view 07"
+    },
+    {
+      "file": "home-desktop-08.jpg",
+      "route": "/",
+      "width": 1440,
+      "label": "Homepage recognition — view 08"
+    }
+  ]
+}
